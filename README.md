@@ -4,7 +4,7 @@ A real-time monitoring dashboard for Proxmox VE that provides comprehensive stat
 
 ## 📋 Overview
 
-ProxmoxVizzo is a Streamlit-based dashboard that connects to your Proxmox VE cluster and displays live resource usage statistics. It tracks CPU, memory, disk, and network metrics for all VMs and containers, with persistent daily network consumption logs.
+PrxmxVizzo is a Streamlit-based dashboard that connects to your Proxmox VE cluster and displays live resource usage statistics. It tracks CPU, memory, disk, and network metrics for all VMs and containers, with persistent daily network consumption logs.
 
 ## ✨ Features
 
@@ -36,7 +36,7 @@ ProxmoxVizzo is a Streamlit-based dashboard that connects to your Proxmox VE clu
 
 1. **Clone or download this repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/sanonyme/prxmxVizzo.git
    cd prxmxVizzo
    ```
 
@@ -49,9 +49,9 @@ ProxmoxVizzo is a Streamlit-based dashboard that connects to your Proxmox VE clu
    
    Edit the configuration section in `proxmon.py` (lines 8-15):
    ```python
-   PROXMOX_HOST = "192.168.10.215"    # Your Proxmox server IP
-   USERNAME = "root@pam"               # Your Proxmox username
-   PASSWORD = "adminadmin"             # Your Proxmox password
+   PROXMOX_HOST = "your.proxmox.ip"    # Your Proxmox server IP
+   USERNAME = "your-username@pam"      # Your Proxmox username
+   PASSWORD = "your-password"          # Your Proxmox password
    VERIFY_SSL = False                  # Set to True if using valid SSL cert
    REFRESH_INTERVAL = 5                # Refresh rate in seconds
    MAX_DAYS = 30                       # Days of history to keep
@@ -112,9 +112,9 @@ The file is updated every refresh cycle and persists across application restarts
 
 | Parameter | Default | Description |
 |-----------|---------|-------------|
-| `PROXMOX_HOST` | "192.168.10.215" | IP address or hostname of your Proxmox server |
-| `USERNAME` | "root@pam" | Proxmox username with monitoring permissions |
-| `PASSWORD` | "adminadmin" | Proxmox password |
+| `PROXMOX_HOST` | - | IP address or hostname of your Proxmox server |
+| `USERNAME` | - | Proxmox username with monitoring permissions |
+| `PASSWORD` | - | Proxmox password |
 | `VERIFY_SSL` | False | Enable SSL certificate verification |
 | `REFRESH_INTERVAL` | 5 | Seconds between data updates |
 | `USAGE_FILE` | "usage_history.json" | File path for storing usage history |
